@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build Your Routine — SleepWell</title>
+  <meta name="description" content="Create a personalised nightly sleep routine with our interactive habit builder. Select habits, build your routine, and start sleeping better.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+  <div class="page-transition"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="why-sleep.html">Why Sleep</a></li>
+        <li><a href="sleep-science.html">Sleep Science</a></li>
+        <li><a href="problems.html">Problems</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="routine.html" class="active">Routine</a></li>
+        <li><a href="evaluation.html">Evaluation</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle theme"><div class="theme-toggle-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div></button></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <canvas class="hero-canvas" id="starsCanvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="page-hero-content">
+      <span class="section-label anim fade-up">Interactive</span>
+      <h1 class="page-hero-title anim fade-up" data-delay="1">Build Your<br><span class="hero-title-accent">Sleep Routine</span></h1>
+      <p class="page-hero-subtitle anim fade-up" data-delay="2">Select the habits you want to incorporate into your nightly routine. Start small — even 2-3 habits can transform your sleep.</p>
+    </div>
+  </section>
+
+  <!-- Routine Builder -->
+  <section class="section">
+    <div class="container">
+      <div class="routine-builder">
+        <div class="routine-habits anim fade-up">
+          <div class="routine-habit" data-habit="screen-free">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Screen-Free Hour</h4><p>No phones or screens 60 min before bed</p></div>
+            <span class="routine-habit-time">9:00 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="herbal-tea">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Herbal Tea</h4><p>Chamomile or valerian root tea</p></div>
+            <span class="routine-habit-time">9:15 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="journaling">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Journaling</h4><p>Write down thoughts or gratitude</p></div>
+            <span class="routine-habit-time">9:20 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="stretching">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><circle cx="12" cy="5" r="3"/><path d="M12 8v8M8 12h8M9 20l3-4 3 4"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Gentle Stretching</h4><p>5-10 minutes of light yoga or stretches</p></div>
+            <span class="routine-habit-time">9:30 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="meditation">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5.5 4 7.5S12 22 12 22s3-3.5 3-5.5 4-4.5 4-7.5a7 7 0 0 0-7-7z"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Meditation</h4><p>10 minutes of guided breathing</p></div>
+            <span class="routine-habit-time">9:40 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="reading">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Read a Book</h4><p>Physical book, fiction or light non-fiction</p></div>
+            <span class="routine-habit-time">9:45 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="dim-lights">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Dim the Lights</h4><p>Switch to warm, low lighting</p></div>
+            <span class="routine-habit-time">9:00 PM</span>
+          </div>
+          <div class="routine-habit" data-habit="sleep">
+            <div class="routine-habit-toggle"><div class="routine-habit-toggle-track"><div class="routine-habit-toggle-thumb"></div></div></div>
+            <div class="routine-habit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+            </div>
+            <div class="routine-habit-info"><h4>Lights Out</h4><p>Close your eyes and drift off by 10 PM</p></div>
+            <span class="routine-habit-time">10:00 PM</span>
+          </div>
+        </div>
+        <div class="routine-summary anim fade-up" data-delay="1">
+          <div class="routine-summary-inner">
+            <div class="routine-summary-header">
+              <h3>Your Routine</h3>
+              <div class="routine-summary-count"><span id="habitCount">0</span> / 8 habits</div>
+            </div>
+            <div class="routine-summary-progress"><div class="routine-summary-progress-bar" id="habitProgressBar"></div></div>
+            <div class="routine-summary-list" id="habitList">
+              <div class="routine-summary-empty">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <p>Select habits to build your bedtime routine</p>
+              </div>
+            </div>
+            <div class="routine-summary-message" id="routineMessage"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback Section -->
+  <section class="feedback-section section" id="feedbackSection">
+    <div class="container">
+      <div class="section-header anim zoom-in">
+        <span class="section-label">Your Voice Matters</span>
+        <h2 class="section-title">Share Your Feedback</h2>
+        <p class="section-subtitle">Help us improve SleepWell by rating your experience and sharing your thoughts.</p>
+      </div>
+      <div class="feedback-card anim fade-scale" id="feedbackCard">
+        <!-- Form -->
+        <div id="feedbackForm">
+          <h3 class="feedback-title">Rate Your Experience</h3>
+          <p class="feedback-subtitle">How helpful was SleepWell for understanding sleep health?</p>
+          <div class="star-rating" id="starRating">
+            <button class="star" data-value="1" aria-label="1 star">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+            <button class="star" data-value="2" aria-label="2 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+            <button class="star" data-value="3" aria-label="3 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+            <button class="star" data-value="4" aria-label="4 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+            <button class="star" data-value="5" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+          </div>
+          <textarea class="feedback-textarea" id="feedbackText" placeholder="Share your thoughts (optional)..."></textarea>
+          <button class="feedback-submit" id="feedbackSubmit">Submit Feedback</button>
+        </div>
+        <!-- Thank You -->
+        <div class="feedback-thankyou" id="feedbackThankyou">
+          <div class="feedback-thankyou-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Thank You! 🌙</h3>
+          <p>Your feedback helps us make SleepWell better for everyone.</p>
+        </div>
+        <!-- Average Rating -->
+        <div class="feedback-avg" id="feedbackAvg" style="display:none;">
+          <span>Average Rating:</span>
+          <span class="feedback-avg-value" id="avgRatingValue">—</span>
+          <span>★</span>
+          <span class="feedback-avg-count" id="avgRatingCount"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"><div class="cta-orb cta-orb--1"></div><div class="cta-orb cta-orb--2"></div><div class="cta-orb cta-orb--3"></div></div>
+    <div class="container">
+      <div class="cta-content anim zoom-in">
+        <span class="section-label">You're Ready</span>
+        <h2 class="cta-title">Sweet dreams start<br>with better habits</h2>
+        <p class="cta-subtitle">Commit to your routine tonight. Your future self will thank you every morning.</p>
+        <a href="index.html" class="btn btn-primary btn-lg">Back to Home <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-inner">
+      <div class="footer-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></div>
+      <p class="footer-text">Designed to help you rest better. By Darsh Maharaja.</p>
+    </div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

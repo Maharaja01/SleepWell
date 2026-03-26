@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sleep Problems — SleepWell</title>
+  <meta name="description" content="Identify common sleep problems like insomnia, screen time, and irregular schedules that may be keeping you awake.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+  <div class="page-transition"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="why-sleep.html">Why Sleep</a></li>
+        <li><a href="sleep-science.html">Sleep Science</a></li>
+        <li><a href="problems.html" class="active">Problems</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="routine.html">Routine</a></li>
+        <li><a href="evaluation.html">Evaluation</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle theme"><div class="theme-toggle-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div></button></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <canvas class="hero-canvas" id="starsCanvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="page-hero-content">
+      <span class="section-label anim fade-up">Chapter 3</span>
+      <h1 class="page-hero-title anim fade-up" data-delay="1">What's Keeping<br>You Awake?</h1>
+      <p class="page-hero-subtitle anim fade-up" data-delay="2">Millions struggle with these sleep disruptors. Recognising the problem is the first step toward better rest.</p>
+    </div>
+  </section>
+
+  <!-- Problems -->
+  <section class="section">
+    <div class="container">
+      <div class="problems-grid">
+        <div class="problem-card anim blink-reveal" data-delay="0">
+          <div class="problem-card-number">01</div>
+          <div class="problem-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/><path d="M8 14s1.5-2 4-2 4 2 4 2"/></svg>
+          </div>
+          <h3>Insomnia</h3>
+          <p>Difficulty falling asleep, staying asleep, or waking too early. Affects 1 in 3 adults and can become chronic without intervention. The racing mind keeps you trapped in a cycle of sleeplessness.</p>
+          <div class="problem-card-stat">
+            <span class="problem-card-stat-value">30%</span>
+            <span class="problem-card-stat-label">of adults affected</span>
+          </div>
+        </div>
+        <div class="problem-card anim blink-reveal" data-delay="1">
+          <div class="problem-card-number">02</div>
+          <div class="problem-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/><path d="M8 6h8M8 10h8"/></svg>
+          </div>
+          <h3>Screen Time Before Bed</h3>
+          <p>Blue light from devices suppresses melatonin production by up to 50%, tricking your brain into staying alert when it should be winding down for the night.</p>
+          <div class="problem-card-stat">
+            <span class="problem-card-stat-value">90%</span>
+            <span class="problem-card-stat-label">use devices before sleep</span>
+          </div>
+        </div>
+        <div class="problem-card anim blink-reveal" data-delay="2">
+          <div class="problem-card-number">03</div>
+          <div class="problem-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/><path d="M4 4l2 2M20 4l-2 2"/></svg>
+          </div>
+          <h3>Irregular Sleep Schedules</h3>
+          <p>Inconsistent bed and wake times disrupt your circadian rhythm, making it harder to fall asleep and reducing sleep quality overall. Weekend lie-ins can shift your clock by hours.</p>
+          <div class="problem-card-stat">
+            <span class="problem-card-stat-value">87%</span>
+            <span class="problem-card-stat-label">have irregular schedules</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depth Section with Reverse Scroll -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header anim zoom-in">
+        <span class="section-label">Going Deeper</span>
+        <h2 class="section-title">The Hidden Cost of Bad Sleep</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;">
+        <div class="anim slide-right">
+          <div class="glass-card" style="padding: 2.5rem;">
+            <h3 class="glass-card-title" style="font-size: 1.3rem; margin-bottom: 1rem;">Physical Impact</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem;">
+              <li style="display: flex; align-items: center; gap: 0.75rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: #f687b3; flex-shrink:0;"></div>
+                Weakened immune system — up to 4x more likely to catch illness
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.75rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: #5b9cf5; flex-shrink:0;"></div>
+                Increased risk of heart disease, diabetes, and obesity
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.75rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: #4fd1c5; flex-shrink:0;"></div>
+                Slower reaction times — comparable to alcohol impairment
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="anim slide-left reverse-scroll">
+          <div class="glass-card" style="padding: 2.5rem;">
+            <h3 class="glass-card-title" style="font-size: 1.3rem; margin-bottom: 1rem;">Mental Impact</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem;">
+              <li style="display: flex; align-items: center; gap: 0.75rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: #a78bfa; flex-shrink:0;"></div>
+                60% increase in emotional reactivity to negative events
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.75rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: #7c6fe0; flex-shrink:0;"></div>
+                Impaired memory consolidation and learning ability
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.75rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: #c4b5fd; flex-shrink:0;"></div>
+                Higher risk of anxiety, depression, and burnout
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Next Chapter -->
+  <section class="cta-section">
+    <div class="cta-bg"><div class="cta-orb cta-orb--1"></div><div class="cta-orb cta-orb--2"></div><div class="cta-orb cta-orb--3"></div></div>
+    <div class="container">
+      <div class="cta-content anim zoom-in">
+        <span class="section-label">Next Chapter</span>
+        <h2 class="cta-title">Solutions for Better Sleep</h2>
+        <p class="cta-subtitle">Now that you know the problems, discover evidence-based strategies to fix them.</p>
+        <a href="solutions.html" class="btn btn-primary btn-lg">Explore Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-inner">
+      <div class="footer-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></div>
+      <p class="footer-text">Designed to help you rest better. By Darsh Maharaja.</p>
+    </div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UX/UI Evaluation — SleepWell</title>
+  <meta name="description" content="A comprehensive UX/UI evaluation of the SleepWell sleep health platform, by Darsh Maharaja.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+  <div class="page-transition"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="why-sleep.html">Why Sleep</a></li>
+        <li><a href="sleep-science.html">Sleep Science</a></li>
+        <li><a href="problems.html">Problems</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="routine.html">Routine</a></li>
+        <li><a href="evaluation.html" class="active">Evaluation</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle theme"><div class="theme-toggle-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div></button></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <canvas class="hero-canvas" id="starsCanvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="page-hero-content">
+      <span class="section-label anim fade-up">Report</span>
+      <h1 class="page-hero-title anim fade-up" data-delay="1">UX/UI Evaluation</h1>
+      <p class="page-hero-subtitle anim fade-up" data-delay="2">A comprehensive review of design decisions, UX principles, and feature effectiveness — by Darsh Maharaja.</p>
+    </div>
+  </section>
+
+  <!-- Design Goals -->
+  <section class="eval-section">
+    <div class="container">
+      <div class="eval-card anim fade-scale">
+        <div class="eval-card-header">
+          <div class="eval-card-icon eval-card-icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Design Goals</h3>
+        </div>
+        <div class="eval-card-body">
+          <p>SleepWell was designed with a singular mission: to educate teenagers about the importance of sleep through an engaging, visually stunning digital experience. The design aims to:</p>
+          <ul>
+            <li>Transform complex sleep science into digestible, interactive content</li>
+            <li>Create an immersive experience that holds attention in an era of short attention spans</li>
+            <li>Encourage positive behavioural change through interactive tools like the routine builder</li>
+            <li>Provide a premium, modern aesthetic that resonates with a teenage audience</li>
+            <li>Maintain accessibility and usability across all devices and screen sizes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target Audience & UX Principles -->
+  <section class="eval-section" style="padding-top: 0;">
+    <div class="container">
+      <div class="eval-grid">
+        <div class="eval-card anim slide-up-3d">
+          <div class="eval-card-header">
+            <div class="eval-card-icon eval-card-icon--blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Target Audience</h3>
+          </div>
+          <div class="eval-card-body">
+            <p><strong>Primary:</strong> Teenagers aged 13–19 who are affected by poor sleep habits, screen overuse, and irregular schedules.</p>
+            <p><strong>Design implications:</strong></p>
+            <ul>
+              <li>Dark theme as default — teens prefer dark mode aesthetics</li>
+              <li>Modern glass-morphism design language aligns with current design trends</li>
+              <li>Interactive elements (quiz, routine builder) keep engagement high</li>
+              <li>Concise, scannable content with visual hierarchy over lengthy paragraphs</li>
+              <li>Mobile-first responsive design for primarily smartphone users</li>
+            </ul>
+          </div>
+        </div>
+        <div class="eval-card anim slide-up-3d" data-delay="2">
+          <div class="eval-card-header">
+            <div class="eval-card-icon eval-card-icon--teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>UX Principles Used</h3>
+          </div>
+          <div class="eval-card-body">
+            <ul>
+              <li><strong>Progressive Disclosure:</strong> Content unfolds chapter-by-chapter, guiding users through a logical journey from understanding to action</li>
+              <li><strong>Visual Feedback:</strong> Every click, hover, and scroll triggers a purposeful animation response</li>
+              <li><strong>Accessibility:</strong> High contrast text, keyboard-navigable elements, semantic HTML, and ARIA labels</li>
+              <li><strong>Cognitive Load Reduction:</strong> Clean layouts, consistent spacing, and minimal visual noise</li>
+              <li><strong>Engagement Loops:</strong> Interactive quiz and routine builder create personalised experiences</li>
+              <li><strong>Responsive Design:</strong> Fluid layouts that adapt seamlessly from 320px to 1440px+ viewports</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UI Design Choices -->
+  <section class="eval-section" style="padding-top: 0;">
+    <div class="container">
+      <div class="eval-card anim fade-scale">
+        <div class="eval-card-header">
+          <div class="eval-card-icon eval-card-icon--pink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>UI Design Choices</h3>
+        </div>
+        <div class="eval-card-body">
+          <p><strong>Colour Palette:</strong> A calming purple-blue-teal spectrum was chosen to evoke nighttime tranquillity. The dark theme uses deep navy backgrounds (#06080f, #0c1020) with vibrant accent purples (#7c6fe0, #a78bfa) for contrast and interactivity.</p>
+          <div class="eval-divider"></div>
+          <p><strong>Typography:</strong> Inter — a geometric sans-serif optimised for screen readability. Weight range from 300 (light body text) to 800 (bold headlines) creates clear visual hierarchy.</p>
+          <div class="eval-divider"></div>
+          <p><strong>Layout System:</strong> CSS Grid and Flexbox drive the layout with a max-width of 1200px. Glass-morphism cards (backdrop-filter blur, semi-transparent backgrounds) create depth without visual heaviness.</p>
+          <div class="eval-divider"></div>
+          <p><strong>Animations:</strong> Scroll-triggered reveals using IntersectionObserver, parallax depth layers, 3D card tilt effects, and micro-interactions (button ripples, spring easings) create an immersive experience that rewards exploration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Effectiveness -->
+  <section class="eval-section" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header anim zoom-in" style="margin-bottom: 2rem;">
+        <span class="section-label">Features</span>
+        <h2 class="section-title">Effectiveness Assessment</h2>
+      </div>
+      <div class="eval-grid">
+        <div class="eval-card anim slide-up-3d">
+          <div class="eval-card-header">
+            <div class="eval-card-icon eval-card-icon--purple">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3>Sleep Quiz</h3>
+          </div>
+          <div class="eval-card-body">
+            <p>The interactive quiz turns passive reading into active self-assessment. By categorising results into three tiers, it provides immediate, personalised feedback — a powerful motivator for behaviour change amongst teens.</p>
+          </div>
+        </div>
+        <div class="eval-card anim slide-up-3d" data-delay="1">
+          <div class="eval-card-header">
+            <div class="eval-card-icon eval-card-icon--blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Routine Builder</h3>
+          </div>
+          <div class="eval-card-body">
+            <p>The toggle-based habit selector provides a gamified experience. Real-time feedback (progress bar, motivational messages) reinforces positive choices. The sticky summary panel creates a persistent sense of accomplishment.</p>
+          </div>
+        </div>
+        <div class="eval-card anim slide-up-3d" data-delay="2">
+          <div class="eval-card-header">
+            <div class="eval-card-icon eval-card-icon--green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Feedback System</h3>
+          </div>
+          <div class="eval-card-body">
+            <p>The star-rating + comment form provides a low-friction feedback channel. localStorage persistence means zero server costs. The live average rating display creates social proof and transparency.</p>
+          </div>
+        </div>
+        <div class="eval-card anim slide-up-3d" data-delay="3">
+          <div class="eval-card-header">
+            <div class="eval-card-icon eval-card-icon--amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <h3>Sleep Reminders</h3>
+          </div>
+          <div class="eval-card-body">
+            <p>Contextual calls-to-action at the end of each chapter guide users through the full journey. The "Next Chapter" pattern creates narrative momentum, encouraging deeper engagement with the content.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Future Improvements -->
+  <section class="eval-section" style="padding-top: 0;">
+    <div class="container">
+      <div class="eval-card anim fade-scale">
+        <div class="eval-card-header">
+          <div class="eval-card-icon eval-card-icon--amber">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <h3>Improvements for Future Iterations</h3>
+        </div>
+        <div class="eval-card-body">
+          <ul>
+            <li><strong>Backend Integration:</strong> Replace localStorage with a lightweight backend (e.g. Firebase) to persist user data across devices and enable aggregate analytics</li>
+            <li><strong>Sleep Tracker:</strong> Add a daily sleep log feature where users can track hours slept, sleep quality, and mood over time with visual trend charts</li>
+            <li><strong>Push Notifications:</strong> Implement browser/PWA push notifications for bedtime reminders based on the user's chosen routine</li>
+            <li><strong>Gamification:</strong> Add streak tracking, achievement badges, and progress milestones to increase long-term engagement</li>
+            <li><strong>Accessibility Audit:</strong> Conduct a full WCAG 2.1 AA audit, add skip-to-content links, and improve keyboard navigation across all interactive components</li>
+            <li><strong>Content Expansion:</strong> Add age-specific sleep recommendations, expert video content, and peer testimonials to increase credibility</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"><div class="cta-orb cta-orb--1"></div><div class="cta-orb cta-orb--2"></div><div class="cta-orb cta-orb--3"></div></div>
+    <div class="container">
+      <div class="cta-content anim zoom-in">
+        <span class="section-label">Explore More</span>
+        <h2 class="cta-title">Ready to improve<br>your sleep?</h2>
+        <p class="cta-subtitle">Start your journey through the SleepWell experience and build healthier sleep habits today.</p>
+        <a href="index.html" class="btn btn-primary btn-lg">Back to Home <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-inner">
+      <div class="footer-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></div>
+      <p class="footer-text">Designed to help you rest better. By Darsh Maharaja.</p>
+    </div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

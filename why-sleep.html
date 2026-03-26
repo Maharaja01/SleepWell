@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Sleep Matters — SleepWell</title>
+  <meta name="description" content="Learn why sleep is essential for mental health, physical recovery, focus, and creativity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+  <div class="page-transition"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <span>SleepWell</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="why-sleep.html" class="active">Why Sleep</a></li>
+        <li><a href="sleep-science.html">Sleep Science</a></li>
+        <li><a href="problems.html">Problems</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="routine.html">Routine</a></li>
+        <li><a href="evaluation.html">Evaluation</a></li>
+        <li>
+          <button class="theme-toggle" aria-label="Toggle theme">
+            <div class="theme-toggle-thumb">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </div>
+          </button>
+        </li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <canvas class="hero-canvas" id="starsCanvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="page-hero-content">
+      <span class="section-label anim fade-up">Chapter 1</span>
+      <h1 class="page-hero-title anim fade-up" data-delay="1">Why Sleep Matters</h1>
+      <p class="page-hero-subtitle anim fade-up" data-delay="2">Sleep isn't a luxury — it's a biological necessity that impacts every aspect of your health and performance.</p>
+    </div>
+  </section>
+
+  <!-- Horizontal Scroll Benefits -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header anim zoom-in">
+        <span class="section-label">The Benefits</span>
+        <h2 class="section-title">What Good Sleep Does for You</h2>
+        <p class="section-subtitle">Scroll through the key areas of your life that are transformed by quality rest.</p>
+      </div>
+    </div>
+    <div class="hscroll-wrapper">
+      <div class="hscroll-track">
+        <div class="hscroll-card glass-card anim fade-up">
+          <div class="glass-card-icon glass-card-icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5.5 4 7.5S12 22 12 22s3-3.5 3-5.5 4-4.5 4-7.5a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <h3 class="glass-card-title">Mental Health</h3>
+          <p class="glass-card-text">Sleep regulates emotions and cognitive function. Chronic deprivation is linked to anxiety, depression, and impaired decision-making. During sleep, your brain processes emotional memories and restores neurotransmitter balance.</p>
+          <div class="glass-card-footer"><span class="glass-card-tag">Cognitive</span><span class="glass-card-tag">Emotional</span></div>
+        </div>
+        <div class="hscroll-card glass-card anim fade-up" data-delay="1">
+          <div class="glass-card-icon glass-card-icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="glass-card-title">Physical Recovery</h3>
+          <p class="glass-card-text">During deep sleep, your body releases growth hormones, repairs tissue, and strengthens your immune system. Athletes who sleep 8+ hours recover faster and perform significantly better.</p>
+          <div class="glass-card-footer"><span class="glass-card-tag">Recovery</span><span class="glass-card-tag">Immunity</span></div>
+        </div>
+        <div class="hscroll-card glass-card anim fade-up" data-delay="2">
+          <div class="glass-card-icon glass-card-icon--teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="glass-card-title">Focus &amp; Productivity</h3>
+          <p class="glass-card-text">Well-rested minds are sharper, more creative, and up to 40% more productive. Sleep consolidates memory, enhances learning, and sharpens problem-solving abilities.</p>
+          <div class="glass-card-footer"><span class="glass-card-tag">Focus</span><span class="glass-card-tag">Memory</span></div>
+        </div>
+        <div class="hscroll-card glass-card anim fade-up" data-delay="3">
+          <div class="glass-card-icon glass-card-icon--pink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="glass-card-title">Creativity &amp; Innovation</h3>
+          <p class="glass-card-text">REM sleep forges unexpected neural connections, fuelling creative breakthroughs. History's greatest ideas — from the periodic table to Google — were conceived during or after sleep.</p>
+          <div class="glass-card-footer"><span class="glass-card-tag">Creativity</span><span class="glass-card-tag">REM</span></div>
+        </div>
+      </div>
+      <div class="hscroll-nav">
+        <button class="hscroll-dot active"></button>
+        <button class="hscroll-dot"></button>
+        <button class="hscroll-dot"></button>
+        <button class="hscroll-dot"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header anim zoom-in">
+        <span class="section-label">By the Numbers</span>
+        <h2 class="section-title">The Sleep Deficit</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+        <div class="glass-card anim blink-reveal" data-delay="0" style="text-align:center; padding: 2.5rem 2rem;">
+          <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">7.5M</div>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Australians suffer from sleep disorders</p>
+        </div>
+        <div class="glass-card anim blink-reveal" data-delay="1" style="text-align:center; padding: 2.5rem 2rem;">
+          <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">$66B</div>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Annual cost of inadequate sleep</p>
+        </div>
+        <div class="glass-card anim blink-reveal" data-delay="2" style="text-align:center; padding: 2.5rem 2rem;">
+          <div style="font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">40%</div>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">More productive when well-rested</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Next Chapter CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"><div class="cta-orb cta-orb--1"></div><div class="cta-orb cta-orb--2"></div><div class="cta-orb cta-orb--3"></div></div>
+    <div class="container">
+      <div class="cta-content anim zoom-in">
+        <span class="section-label">Next Chapter</span>
+        <h2 class="cta-title">Understand Your Sleep Cycle</h2>
+        <p class="cta-subtitle">Dive into the science behind each sleep stage and discover what happens to your brain every night.</p>
+        <a href="sleep-science.html" class="btn btn-primary btn-lg">
+          Explore Sleep Science
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></div>
+        <p class="footer-text">Designed to help you rest better. By Darsh Maharaja.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solutions & Tips — SleepWell</title>
+  <meta name="description" content="Evidence-based tips and strategies to improve your sleep quality and build healthier habits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+  <div class="animated-bg"></div>
+  <div class="page-transition"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="why-sleep.html">Why Sleep</a></li>
+        <li><a href="sleep-science.html">Sleep Science</a></li>
+        <li><a href="problems.html">Problems</a></li>
+        <li><a href="solutions.html" class="active">Solutions</a></li>
+        <li><a href="routine.html">Routine</a></li>
+        <li><a href="evaluation.html">Evaluation</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle theme"><div class="theme-toggle-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div></button></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <canvas class="hero-canvas" id="starsCanvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="page-hero-content">
+      <span class="section-label anim fade-up">Chapter 4</span>
+      <h1 class="page-hero-title anim fade-up" data-delay="1">Solutions for<br><span class="hero-title-accent">Better Sleep</span></h1>
+      <p class="page-hero-subtitle anim fade-up" data-delay="2">Small changes can make a big difference. Try incorporating these evidence-based tips into your daily routine.</p>
+    </div>
+  </section>
+
+  <!-- Tips Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="tips-grid">
+        <div class="tip-card anim fade-up" data-delay="0">
+          <div class="tip-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="8" y1="18" x2="16" y2="18"/><path d="M9 6l6 5-6 5"/></svg>
+          </div>
+          <h3>Reduce Screen Time</h3>
+          <p>Put away screens 60 minutes before bed. Blue light suppresses melatonin by up to 50%. Use night mode if you must use devices in the evening.</p>
+        </div>
+        <div class="tip-card anim fade-up" data-delay="1">
+          <div class="tip-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Consistent Schedule</h3>
+          <p>Go to bed and wake up at the same time every day — even on weekends. Your circadian rhythm thrives on regularity.</p>
+        </div>
+        <div class="tip-card anim fade-up" data-delay="2">
+          <div class="tip-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <h3>Relaxation Techniques</h3>
+          <p>Practice deep breathing, meditation, or progressive muscle relaxation to calm your nervous system before bed.</p>
+        </div>
+        <div class="tip-card anim fade-up" data-delay="3">
+          <div class="tip-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/></svg>
+          </div>
+          <h3>Optimise Your Environment</h3>
+          <p>Keep your bedroom cool (16-18°C), dark, and quiet. Invest in comfortable bedding and block out light sources.</p>
+        </div>
+        <div class="tip-card anim fade-up" data-delay="4">
+          <div class="tip-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3>Watch Your Intake</h3>
+          <p>Avoid caffeine after 2pm and heavy meals 3 hours before bed. Alcohol disrupts REM sleep quality even in small amounts.</p>
+        </div>
+        <div class="tip-card anim fade-up" data-delay="5">
+          <div class="tip-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <h3>Exercise Regularly</h3>
+          <p>30 minutes of daily activity improves sleep quality. But avoid intense workouts within 3 hours of bedtime.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extra Tip -->
+  <section class="section section--alt">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center;">
+        <div class="anim zoom-in">
+          <div class="glass-card" style="padding: 3rem; text-align: center;">
+            <div style="font-size: 4rem; margin-bottom: 1rem;">🌡️</div>
+            <h3 class="glass-card-title" style="font-size: 1.4rem; margin-bottom: 0.75rem;">The Temperature Sweet Spot</h3>
+            <p class="glass-card-text" style="margin-bottom: 0;">Your body needs to cool down by 1-2°C to initiate sleep. A bedroom temperature of 16-18°C (60-65°F) is optimal. Taking a warm shower before bed actually helps — as your body cools afterwards, it signals sleepiness.</p>
+          </div>
+        </div>
+        <div class="anim zoom-in" data-delay="2">
+          <div class="glass-card" style="padding: 3rem; text-align: center;">
+            <div style="font-size: 4rem; margin-bottom: 1rem;">📖</div>
+            <h3 class="glass-card-title" style="font-size: 1.4rem; margin-bottom: 0.75rem;">The Wind-Down Ritual</h3>
+            <p class="glass-card-text" style="margin-bottom: 0;">Create a consistent 30-60 minute wind-down routine. This trains your brain to associate specific behaviours with sleep. Reading, stretching, and journaling are proven pre-sleep activities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sleep Health Quiz -->
+  <section class="quiz-section section" id="quizSection">
+    <div class="container">
+      <div class="section-header anim zoom-in">
+        <span class="section-label">Self-Assessment</span>
+        <h2 class="section-title">Sleep Health Quiz</h2>
+        <p class="section-subtitle">Answer 5 quick questions to assess your sleep habits and get personalised insight.</p>
+      </div>
+      <div class="quiz-card anim fade-scale" id="quizCard">
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgress"></div></div>
+        <!-- Quiz Body (rendered by JS) -->
+        <div id="quizBody"></div>
+        <!-- Quiz Result -->
+        <div class="quiz-result" id="quizResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Analytics Dashboard -->
+  <section class="analytics-section section section--alt" id="analyticsSection">
+    <div class="container">
+      <div class="section-header anim zoom-in">
+        <span class="section-label">Community Data</span>
+        <h2 class="section-title">Quiz Analytics</h2>
+        <p class="section-subtitle">See how others compare — data updates live as users complete the quiz.</p>
+      </div>
+      <div class="analytics-grid">
+        <div class="analytics-card anim slide-up-3d">
+          <h4>Completion Rate</h4>
+          <canvas id="completionChart"></canvas>
+        </div>
+        <div class="analytics-card anim slide-up-3d" data-delay="1">
+          <h4>Result Distribution</h4>
+          <canvas id="distributionChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Next Chapter -->
+  <section class="cta-section">
+    <div class="cta-bg"><div class="cta-orb cta-orb--1"></div><div class="cta-orb cta-orb--2"></div><div class="cta-orb cta-orb--3"></div></div>
+    <div class="container">
+      <div class="cta-content anim zoom-in">
+        <span class="section-label">Final Chapter</span>
+        <h2 class="cta-title">Build Your<br>Sleep Routine</h2>
+        <p class="cta-subtitle">Put it all together. Create a personalised nightly routine with our interactive builder.</p>
+        <a href="routine.html" class="btn btn-primary btn-lg">Build Your Routine <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-inner">
+      <div class="footer-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>SleepWell</span></div>
+      <p class="footer-text">Designed to help you rest better. By Darsh Maharaja.</p>
+    </div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
